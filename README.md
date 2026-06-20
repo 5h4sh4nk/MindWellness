@@ -33,6 +33,18 @@ OPENAI_REALTIME_MODEL=gpt-realtime-2
 
 The app uses a server-side route at `/api/session` to mint short-lived Realtime client secrets. The browser never receives your long-lived OpenAI API key.
 
+## Verification
+
+Run these before submitting or deploying:
+
+```bash
+pnpm test
+pnpm type-check
+pnpm build
+```
+
+The test suite checks Sahaay's safety prompt, India crisis contacts, hidden profile-context handling, anti-hallucination guardrails, keyboard support, accessibility markers, API-key sanitization, and repository hygiene.
+
 ## Deploy On Vercel
 
 Import this folder as a Vercel project and set the root directory to:

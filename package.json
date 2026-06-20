@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
-    "test": "node tests/guardrails.test.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:ci": "pnpm test && pnpm type-check",
     "start": "next start",
     "type-check": "tsc --noEmit"
   },
